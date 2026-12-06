@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b14">
+  <meta name="description" content="Syed Zain Ullah - Aspiring AI Engineer, developer and technology enthusiast. Explore my skills and projects.">
+  <meta name="author" content="Syed Zain Ullah">
+
+  <title>Syed Zain Ullah | Digital Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Scroll progress -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Background effects -->
+  <canvas id="particles"></canvas>
+  <div class="background-glow glow-one"></div>
+  <div class="background-glow glow-two"></div>
+
+  <!-- Navigation -->
+  <header class="header">
+    <a href="#home" class="logo">SZU<span>.</span></a>
+
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">
+        ☀
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero section" id="home">
+
+      <div class="hero-content reveal">
+        <div class="availability">
+          <span class="pulse-dot"></span>
+          TECHNOLOGY ENTHUSIAST
+        </div>
+
+        <p class="eyebrow">HELLO, WORLD! I'M</p>
+
+        <h1>
+          Syed Zain<br>
+          <span class="gradient-text">Ullah.</span>
+        </h1>
+
+        <h2>
+          I'm an <span id="typing">Aspiring AI Engineer</span><span class="cursor">|</span>
+        </h2>
+
+        <p class="hero-description">
+          I explore technology, write code, experiment with AI
+          and transform creative ideas into meaningful digital projects.
+          Welcome to my digital world.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary">
+            Explore My Work <span>↗</span>
+          </a>
+
+          <a href="#contact" class="btn secondary">
+            Let's Connect
+          </a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/YOUR_USERNAME"
+             target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"
+             target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="profile-frame">
+          <img src="zain.jpeg"
+               alt="Portrait of Syed Zain Ullah"
+               onerror="this.style.display='none';document.getElementById('photoFallback').style.display='grid'">
+
+          <div class="photo-fallback" id="photoFallback">
+            SZU
+          </div>
+        </div>
+
+        <div class="floating-card card-top">
+          <span>✦</span> AI & Innovation
+        </div>
+
+        <div class="floating-card card-bottom">
+          <span>⌘</span> Building Projects
+        </div>
+      </div>
+
+    </section>
+
+    <!-- STATS -->
+    <section class="stats section reveal">
+      <div class="stat-card">
+        <h3>10<span>+</span></h3>
+        <p>Technical Skills</p>
+      </div>
+      <div class="stat-card">
+        <h3>02</h3>
+        <p>Featured Projects</p>
+      </div>
+      <div class="stat-card">
+        <h3>∞</h3>
+        <p>Ideas to Explore</p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 / ABOUT ME</p>
+        <h2>Beyond the <span>Code.</span></h2>
+        <p>Curiosity is where every great idea begins.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card glass reveal">
+          <div class="about-icon">◈</div>
+          <h3>Who Am I?</h3>
+          <p>
+            I'm Syed Zain Ullah, a student and technology enthusiast
+            passionate about programming, artificial intelligence,
+            data science and software development.
+          </p>
+          <p>
+            I enjoy exploring new technologies and creating projects
+            that turn interesting ideas into useful experiences.
+          </p>
+        </div>
+
+        <div class="about-card glass reveal">
+          <div class="about-icon">✧</div>
+          <h3>My Vision</h3>
+          <p>
+            My goal is to become an AI engineer, develop meaningful
+            technology and eventually build innovative products
+            that solve real-world problems.
+          </p>
+          <div class="mini-tags">
+            <span>Learn</span>
+            <span>Build</span>
+            <span>Innovate</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow">02 / MY TECHNOLOGY STACK</p>
+        <h2>Skills & <span>Expertise.</span></h2>
+        <p>Technologies I'm learning and working with.</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card reveal">
+          <span class="skill-symbol">Py</span>
+          <h3>Python</h3>
+          <p>Programming</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <span class="skill-symbol">H</span>
+          <h3>HTML</h3>
+          <p>Web Structure</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <span class="skill-symbol">#</span>
+          <h3>CSS</h3>
+          <p>Web Design</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <span class="skill-symbol">JS</span>
+          <h3>JavaScript</h3>
+          <p>Web Development</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <span class="skill-symbol">AI</span>
+          <h3>Artificial Intelligence</h3>
+          <p>AI Development</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <span class="skill-symbol">DS</span>
+          <h3>Data Science</h3>
+          <p>Data Exploration</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <span class="skill-symbol">DA</span>
+          <h3>Data Analysis</h3>
+          <p>Data Insights</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <span class="skill-symbol">DS</span>
+          <h3>Data Structures</h3>
+          <p>Problem Solving</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <span class="skill-symbol">PG</span>
+          <h3>Pygame</h3>
+          <p>Game Development</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <span class="skill-symbol">B</span>
+          <h3>Bootstrap</h3>
+          <p>Responsive Design</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow">03 / SELECTED WORK</p>
+        <h2>Projects I've <span>Built.</span></h2>
+        <p>Ideas, experiments and technology in action.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card glass reveal">
+          <div class="project-top">
+            <div class="project-icon">✦</div>
+            <span class="project-id">PROJECT_001</span>
+          </div>
+
+          <p class="project-category">AI SOFTWARE / INNOVATION</p>
+          <h3>Zenta AI</h3>
+
+          <p class="project-description">
+            An AI software project exploring intelligent assistance
+            and useful digital tools to help solve everyday problems.
+          </p>
+
+          <div class="project-tags">
+            <span>AI</span>
+            <span>Software</span>
+            <span>Innovation</span>
+          </div>
+
+          <button class="details-btn"
+                  data-project="zenta">
+            Explore Project <span>↗</span>
+          </button>
+        </article>
+
+        <article class="project-card glass reveal">
+          <div class="project-top">
+            <div class="project-icon">⌘</div>
+            <span class="project-id">PROJECT_002</span>
+          </div>
+
+          <p class="project-category">DESKTOP AI / AUTOMATION</p>
+          <h3>JARVIUS AI</h3>
+
+          <p class="project-description">
+            A personal desktop AI assistant project focused on
+            voice interaction, intelligent responses and automation.
+          </p>
+
+          <div class="project-tags">
+            <span>Python</span>
+            <span>AI</span>
+            <span>Voice</span>
+          </div>
+
+          <button class="details-btn"
+                  data-project="jarvius">
+            Explore Project <span>↗</span>
+          </button>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- GOALS -->
+    <section class="section goals-section">
+      <div class="goal-box reveal">
+        <p class="eyebrow">04 / WHAT'S NEXT?</p>
+        <h2>Dream. Learn. <span>Build.</span></h2>
+        <p>
+          I'm on a continuous journey of learning, experimenting
+          and building technology. This is only the beginning.
+        </p>
+        <a href="#contact" class="btn primary">Connect With Me ↗</a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="section-heading reveal">
+        <p class="eyebrow">05 / CONTACT</p>
+        <h2>Let's Create <span>Something.</span></h2>
+        <p>Have an idea or want to connect? Send me a message.</p>
+      </div>
+
+      <form class="contact-form glass reveal" id="contactForm">
+        <label for="visitorName">Your name</label>
+        <input type="text" id="visitorName"
+               placeholder="Enter your name" required maxlength="80">
+
+        <label for="visitorEmail">Your email</label>
+        <input type="email" id="visitorEmail"
+               placeholder="Enter your email" required maxlength="120">
+
+        <label for="visitorMessage">Your message</label>
+        <textarea id="visitorMessage"
+                  placeholder="Write your message..."
+                  required maxlength="2000"></textarea>
+
+        <button class="btn primary" type="submit">
+          Send Message ↗
+        </button>
+
+        <p class="form-note" id="formNote" aria-live="polite">
+          Your email app will open to send your message.
+        </p>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- PROJECT MODAL -->
+  <div class="modal" id="projectModal"
+       role="dialog" aria-modal="true"
+       aria-labelledby="modalTitle" aria-hidden="true">
+
+    <div class="modal-content glass">
+      <button class="modal-close" id="modalClose"
+              aria-label="Close project details">×</button>
+      <p class="eyebrow">PROJECT DETAILS</p>
+      <h2 id="modalTitle">Project Name</h2>
+      <p id="modalDescription"></p>
+      <div id="modalTags" class="project-tags"></div>
+      <p class="modal-note">
+        This project is part of my ongoing development journey.
+      </p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="#home" class="logo">SZU<span>.</span></a>
+    <p>© <span id="year"></span> Syed Zain Ullah. Built with curiosity & code.</p>
+    <a href="#home" class="back-top">Back to top ↑</a>
+  </footer>
+
+  <button class="top-btn" id="topBtn"
+          aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
